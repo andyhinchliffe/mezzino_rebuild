@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+ 
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<style>
+@keyframes infinite-scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes infinite-scroll-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Left (default) */
+.animate-infinite-scroll-left {
+  animation: infinite-scroll-left 25s linear infinite;
+}
+
+/* Right */
+.animate-infinite-scroll-right {
+  animation: infinite-scroll-right 25s linear infinite;
+}
+</style>
+
+
+
+  <title>Document</title>
+</head>
+
+<body class="w-full max-w-[1280px] mx-auto">
+
+
+
+
+  <!-- ------------ MENU MOCK UP ------------- -->
+  <nav class="w-full" >
+    <div class="h-16 bg-black"></div>
+    <div class="h-10 bg-red-400"></div>
+
+  </nav>
+  <!-- ------------ MENU MOCK UP ------------- -->
+
+
+
+
+
+
+  <!-- ------------Hero ------------ -->
+
+  <section class="mx-auto w-full">
+
+
+
+   <div class="md:px-16 px-4" >
+         
+           <div class="flex flex-col justify-start mt-14  ">
+             <h1 class="text-3xl font-extrabold tracking-tight md:text-5xl uppercase">Albany Student Village</h1>
+              <div class="mb-6 ">
+             <button class="inline-flex items-center rounded-full bg-red-400 px-5 py-2 text-xs font-semibold text-white mt-4 ring-1 ring-red-400 uppercase"
+               >Early Bird Offer</button
+             >
+
+             <button class="inline-flex items-center rounded-full bg-teal-400 px-5 py-2 text-xs font-semibold text-white ring-1 ring-teal-400   uppercase"
+               >Refer a friend</button
+             >
+
+
+             <button class="inline-flex rounded-full bg-gradient-to-r
+             from-red-400 via-yellow-400 to-teal-400 p-[1px]">
+  <span class="inline-flex items-center rounded-full
+               bg-white px-3 py-2 text-xs font-semibold text-black uppercase">
+    See All Offers
+              </button>
+</span>
+
+           </div>
+            <img src="images/Rectangle 40.png" alt="" class="mt-2" id="hero-image" />
+         </div>
+
+         <div class="flex flex-wrap gap-4 md:gap-0 w-full justify-between
+         ">
+</div>
+</section>
+
+<!-- ------------------------------ -->
+<section>
+
+  <div class="flex flex-col md:flex-row md:px-16 px-4" >
+  <div class="md:w-2/3 mt-12 ">
+    <h1 class="font-semibold  text-2xl w-full uppercase ">
+      Student Accommodation in coventry 
+    </h1>
+    <p class="mr-24 text-sm mt-4">Albany Student Village is Coventry’s newest and most exciting alternative to staying in a traditional block of student accommodation. At an affordable price you can stay in one of our cosy and comfortable rooms with the vibrant city of Coventry on your doorstep.</p>
+  </div>
+  <div class="md:w-1/3 mt-12 ">
+    <h2 class="font-semibold  text-xl w-full uppercase ">
+      Contact Details
+    </h2>
+    <p class="mr-24 text-sm mt-4">line1</p>
+    <p class="mr-24 text-sm mt-2">line1</p>
+    <p class="mr-24 text-sm mt-2">line1</p>
+    <p class="mr-24 text-sm mt-2">line1</p>
+  </div>
+</div>
+</div>
+</section>
+
+
+<!-- ------------------------------ -->
+
+
+<section>
+<div class="flex flex-col md:flex-row md:px-16 px-4" >
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
+
+  <div class="bg-slate-200 aspect-square"><img 
+    src="images/Rectangle 44.png"
+    alt=""
+    class="w-full h-full object-fit" />
+  </div>
+
+  <div class="w-full h-full ">
+
+<div class="w-full h-1/2 ">
+  
+  <img
+  src="images/Rectangle 45.png"
+  alt=""
+  class="objext-fit"
+/>
+
+  </div>
+
+
+<div class="flex grid grid-cols-2 w-full h-1/2 gap-4 ">
+<div class="w-full aspect-square"><img 
+    src="images/Rectangle 46.png"
+    alt=""
+    class="w-full h-full object-fit" /></div>
+<div class="bg-slate-200 aspect-square"><img 
+    src="images/Rectangle 46.png"
+    class="w-full h-full object-fit" /></div>
+</div>
+
+  </div>
+</div>
+</div>
+</section>
+<!-- ----------- ------------ -->
+
+
+<section>
+<div class="flex flex-col md:flex-row md:px-16 px-4 mt-12 bg-slate-100 py-12" >
+  <div class="w-2/5 text-3xl font-bold uppercase"><h2 class="">Living at Albany student village</h2>
+    <button class="bg-red-400 text-white p-1 text-xs px-6">button</button>
+  </div>
+  <div class="w-3/5 text-sm">Getting to lectures will be a breeze with a short cycle, walk or even an adrenaline pumped e-scooter ride away, you just need to roll out of bed… Albany Student Village is packed with the very best and biggest amenity space of any student accommodation block in the city. You won’t be short of things to do, from working out in our high-tech smart gym, catching a movie in our breathtaking cinema, competing with your mates in our dedicated gaming room, to simply chilling in one of our many Chill Out Lounges.
+
+If this isn’t enough then why not try cooking for a party in our sweet Theatre Kitchen and Group Dining Room – the list goes on… there really is something for everyone. Whether you choose one of our stunning Loft Style Studios, plush en suite Cluster Apartments (for you and up to 9 of your mates) or select one of our huge swanky Studios, you will be sleeping in the best student pad in the city! Tell your friends about what you have found online and get it booked fast, before all the beds get sold!</div>
+</div>
+</section>
+
+<!-- ----------- ------------ -->
+<section class="mt-12">
+  <div class="relative md:px-16 px-4">
+
+    <div class="relative">
+  <!-- Background image -->
+  <img
+    src="images/Rectangle 58.png"
+    alt=""
+    class="w-full h-[400px] object-cover rounded-lg"
+  />
+
+  <!-- Mobile-only overlay -->
+  <div class="absolute inset-0 bg-black/50 rounded-lg md:hidden"></div>
+</div>
+
+
+    <!-- Overlay content -->
+    <div class="absolute inset-0 flex">
+      <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-8 px-8 text-white">
+
+        <!-- Column 1 -->
+        <div class="h-full flex flex-col justify-end md:pl-16 pb-6">
+  <h2 class="text-3xl font-bold mb-2">
+    Virtual Room Tour
+  </h2>
+  <p class="text-sm">
+    Step inside Albany Student Village with our virtual tours. Explore your future room and discover all the state-of-the-art facilities available to you. Take your time getting to know the place you’ll soon call home.
+  </p>
+</div>
+
+
+        <!-- Column 2 -->
+        <div class="h-full flex flex-col justify-end  pb-6">
+          <div class="w-full flex flex-col md:flex-row md:justify-end md:pr-16 gap-2">
+          <button class="bg-red-400 text-white py-2 text-xs px-6">button</button>
+          <button class="bg-teal-400 text-white py-2 text-xs px-6">button</button>
+          <button class="bg-yellow-400 text-white py-2 text-xs px-6">button</button>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ----------- ------------ -->
+
+<section>
+  <div class="flex flex-col md:flex-row md:px-16 px-4 mt-12">
+    
+    <!-- LEFT COLUMN -->
+    <div class="md:w-1/2 flex flex-col justify-between">
+      <h2 class="text-3xl font-semibold">
+        Excellent location for studying and socialising
+      </h2>
+
+      <p class="text-sm pr-24">
+        Located in the popular area of Earlsdon, students are placed in a well-connected area.
+        Just a short walk or cycle from local shops and transport links - giving you quick access
+        to the city centre and university.
+      </p>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="md:w-1/2 relative">
+  <img
+    src="images/Rectangle 131.png"
+    alt=""
+    class="block w-full h-auto"
+  />
+
+  <button
+    class="absolute inset-0 m-auto
+           h-fit w-fit
+            bg-red-400
+           px-6 py-3 text-sm font-semibold text-white
+           hover:bg-red-500"
+  >
+    Explore Location
+  </button>
+</div>
+
+  </div>
+</section>
+ 
+
+<!-- ----------- ------------ -->
+        
+<!-- ----------- ------------ -->
+
+
+<section class="">
+
+<!-- --------------- Our Rooms Nav --------------     -->
+  <div class="w-full flex flex-col md:flex-row md:px-16 px-4 mt-12   " >
+
+
+  <div class="flex items-center justify-between w-full ">
+  <h3 class="text-3xl font-semibold ">Our Rooms</h3>
+  <div class="md:hidden ">
+  <img
+    src="images/filter.png"
+    alt="Filter"
+    class="w-6 h-6"
+  />
+</div>
+  <div class="hidden md:flex gap-4">
+
+
+
+  <p class="flex items-center gap-1 text-sm font-bold">
+  Price
+  <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor">
+    <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.06l3.71-3.83a.75.75 0 111.08 1.04l-4.25 4.38a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+  </svg>
+  </p>
+
+
+
+
+  <p class="flex items-center gap-1 text-sm font-bold">
+  Availability
+  <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor">
+    <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.06l3.71-3.83a.75.75 0 111.08 1.04l-4.25 4.38a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+  </svg>
+</p>
+
+
+
+  <p class="flex items-center gap-1 text-sm font-bold">Year of Stay:<span class="text-sm font-normal">2026/26</span><svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor">
+    <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.06l3.71-3.83a.75.75 0 111.08 1.04l-4.25 4.38a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+  </svg></p>
+
+
+  <p class="flex items-center gap-1 text-sm font-bold">Room Type:<span class="text-sm font-normal">All Rooms</span><svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor">
+    <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.06l3.71-3.83a.75.75 0 111.08 1.04l-4.25 4.38a.75.75 0 01-1.08 0L5.21 8.27a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
+  </svg></p>
+
+  
+    </div>
+
+    
+
+
+
+</div>
+
+  </div> 
+
+<!-- -------- Nav -------------------   -->
+
+
+<div class="flex flex-col md:flex-row md:px-16 px-4 mt-12">
+  <div class="grid w-full md:grid-cols-3 sm:grid-cols-2 gap-6">
+
+  <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 mx-auto w-full">
+    
+    <img src="images/Rectangle 103.png" alt="" class=" w-full object-fit" />
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      <button class="bg-red-400
+           px-3 py-1 text-sm font-semibold text-white uppercase
+           hover:bg-red-500">Reserve Your Room</button>
+      <button class="bg-white text-red-400
+           px-3 py-1 text-sm font-semibold border border-red-400 uppercase
+           hover:bg-red-500">more info</button>
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+
+
+  <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+    <img src="images/Rectangle 103.png" alt="" class="w-full  object-fit" />
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      <button class="bg-red-400
+           px-3 py-1 text-sm font-semibold text-white uppercase
+           hover:bg-red-500">Reserve Your Room</button>
+      <button class="bg-white text-red-400
+           px-3 py-1 text-sm font-semibold border border-red-400 uppercase
+           hover:bg-red-500">more info</button>
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+  <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+    <img src="images/Rectangle 103.png" alt="" class="w-full  object-fit" />
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      <button class="bg-red-400
+           px-3 py-1 text-sm font-semibold text-white uppercase
+           hover:bg-red-500">Reserve Your Room</button>
+      <button class="bg-white text-red-400
+           px-3 py-1 text-sm font-semibold border border-red-400 uppercase
+           hover:bg-red-500">more info</button>
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+
+  <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+    <img src="images/Rectangle 103.png" alt="" class="w-full  object-fit" />
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      <button class="bg-red-400
+           px-3 py-1 text-sm font-semibold text-white uppercase
+           hover:bg-red-500">Reserve Your Room</button>
+      <button class="bg-white text-red-400
+           px-3 py-1 text-sm font-semibold border border-red-400 uppercase
+           hover:bg-red-500">more info</button>
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+
+  <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+    <img src="images/Rectangle 103.png" alt="" class="w-full  object-fit" />
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      <button class="bg-red-400
+           px-3 py-1 text-sm font-semibold text-white uppercase
+           hover:bg-red-500">Reserve Your Room</button>
+      <button class="bg-white text-red-400
+           px-3 py-1 text-sm font-semibold border border-red-400 uppercase
+           hover:bg-red-500">more info</button>
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+
+  <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+    <img src="images/Rectangle 103.png" alt="" class="w-full  object-fit" />
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      <button class="bg-red-400
+           px-3 py-1 text-sm font-semibold text-white uppercase
+           hover:bg-red-500">Reserve Your Room</button>
+      <button class="bg-white text-red-400
+           px-3 py-1 text-sm font-semibold border border-red-400 uppercase
+           hover:bg-red-500">more info</button>
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+
+  <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+    <img src="images/Rectangle 103.png" alt="" class="w-full  object-fit" />
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      <button class="bg-red-400
+           px-3 py-1 text-sm font-semibold text-white uppercase
+           hover:bg-red-500">Reserve Your Room</button>
+      <button class="bg-white text-red-400
+           px-3 py-1 text-sm font-semibold border border-red-400 uppercase
+           hover:bg-red-500">more info</button>
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+
+  <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+    <img src="images/Rectangle 103.png" alt="" class="w-full  object-fit" />
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      <button class="bg-red-400
+           px-3 py-1 text-sm font-semibold text-white uppercase
+           hover:bg-red-500">Reserve Your Room</button>
+      <button class="bg-white text-red-400
+           px-3 py-1 text-sm font-semibold border border-red-400 uppercase
+           hover:bg-red-500">more info</button>
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+
+  <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+    <img src="images/Rectangle 103.png" alt="" class="w-full  object-fit" />
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      <button class="bg-red-400
+           px-3 py-1 text-sm font-semibold text-white uppercase
+           hover:bg-red-500">Reserve Your Room</button>
+      <button class="bg-white text-red-400
+           px-3 py-1 text-sm font-semibold border border-red-400 uppercase
+           hover:bg-red-500">more info</button>
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+
+  <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+    <img src="images/Rectangle 103.png" alt="" class="w-full  object-fit" />
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      <button class="bg-red-400
+           px-3 py-1 text-sm font-semibold text-white uppercase
+           hover:bg-red-500">Reserve Your Room</button>
+      <button class="bg-white text-red-400
+           px-3 py-1 text-sm font-semibold border border-red-400 uppercase
+           hover:bg-red-500">more info</button>
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+
+  <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    <!-- -------Image------- -->
+    <div class="relative">
+  <img
+    src="images/Rectangle 103.png"
+    alt=""
+    class="w-full object-cover"
+  />
+
+  <button class="absolute top-4 right-4 bg-red-200 text-red-400 text-xs px-2 py-1 rounded uppercase rounded-xl">
+    Available
+  </button>
+</div>
+<!-- -------Image------- -->
+
+
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      <button class="bg-red-400
+           px-3 py-1 text-sm font-semibold text-white uppercase
+           hover:bg-red-500">Reserve Your Room</button>
+      <button class="bg-white text-red-400
+           px-3 py-1 text-sm font-semibold border border-red-400 uppercase
+           hover:bg-red-500">more info</button>
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+</div>
+
+  </div>
+  
+</section>             
+
+
+<!-- ----------- ------------ -->
+
+
+<!-- ----------- ------------ -->
+
+
+<section>
+  <div class="hidden lg:flex flex-col lg:flex-row md:px-16 px-4 mt-12">
+
+  <div class=" bg-black w-full flex  rounded-t-lg ">
+    <div class="w-4/5 pr-24 pl-12 py-12">
+    <h3 class="text-white text-4xl font-extrabold">Unsure about University?</h3>
+    <p class="text-white">Book you place at Mezzino with no worry! We offer our residence no visa, no pay so if you’re unable to secure a visa will no charge you!</p>
+    </div>
+    <div class="w-1/5 flex "><button class="bg-red-400 mx-auto my-auto text-semibold text-white  py-2 px-6 mr-8 ">More Information</button></div>
+  </div>
+  
+
+  </div> 
+  
+  <div class="h-2 mx-4 md:mx-16 rounded-b-lg
+            bg-gradient-to-r from-red-400 via-yellow-400 to-teal-400">
+</div>
+
+</section>             
+
+
+<!-- ----------- ------------ -->
+
+<!-- ----------- ------------ -->
+
+
+<section>
+  <div class="md:px-16 px-4 mt-12 py-12 bg-slate-100">
+
+    <!-- --------------- Whats Included Nav -------------- -->
+    <div class="w-full flex flex-col md:flex-row">
+      <div class="flex items-center justify-between w-full">
+        <h3 class="text-3xl font-semibold">Whats Included?</h3>
+      </div>
+    </div>
+    <!-- --------------- Whats Included Nav -------------- -->
+
+    
+      <div class="grid w-full md:grid-cols-3 sm:grid-cols-2 w-full gap-6 mt-12">
+        
+   <!-- ----------------------card------------------------------------      -->
+
+        <div class="bg-white p-8">
+          <div class="flex items-center gap-2">
+        <img src="/images/Vector (1).png" alt="" class="w-5 h-5" />
+        <span class="pl-2 text-lg font-semibold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        </div>
+        
+  <!-- ----------------------card------------------------------------      -->      
+
+     <!-- ----------------------card------------------------------------      -->
+
+        <div class="bg-white p-8">
+          <div class="flex items-center gap-2">
+        <img src="/images/Vector (1).png" alt="" class="w-5 h-5" />
+        <span class="pl-2 text-lg font-semibold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        </div>
+        
+  <!-- ----------------------card------------------------------------      -->     
+
+     <!-- ----------------------card------------------------------------      -->
+
+        <div class="bg-white p-8">
+          <div class="flex items-center gap-2">
+        <img src="/images/Vector (1).png" alt="" class="w-5 h-5" />
+        <span class="pl-2 text-lg font-semibold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        </div>
+        
+  <!-- ----------------------card------------------------------------      -->     
+
+     <!-- ----------------------card------------------------------------      -->
+
+        <div class="bg-white p-8">
+          <div class="flex items-center gap-2">
+        <img src="/images/Vector (1).png" alt="" class="w-5 h-5" />
+        <span class="pl-2 text-lg font-semibold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        </div>
+        
+  <!-- ----------------------card------------------------------------      -->  
+   
+     <!-- ----------------------card------------------------------------      -->
+
+        <div class="bg-white p-8">
+          <div class="flex items-center gap-2">
+        <img src="/images/Vector (1).png" alt="" class="w-5 h-5" />
+        <span class="pl-2 text-lg font-semibold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        </div>
+        
+  <!-- ----------------------card------------------------------------      -->     
+
+     <!-- ----------------------card------------------------------------      -->
+
+        <div class="bg-white p-8">
+          <div class="flex items-center gap-2">
+        <img src="/images/Vector (1).png" alt="" class="w-5 h-5" />
+        <span class="pl-2 text-lg font-semibold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        </div>
+        
+  <!-- ----------------------card------------------------------------      -->     
+
+     <!-- ----------------------card------------------------------------      -->
+
+        <div class="bg-white p-8">
+          <div class="flex items-center gap-2">
+        <img src="/images/Vector (1).png" alt="" class="w-5 h-5" />
+        <span class="pl-2 text-lg font-semibold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        </div>
+        
+  <!-- ----------------------card------------------------------------      -->     
+
+     <!-- ----------------------card------------------------------------      -->
+
+        <div class="bg-white p-8">
+          <div class="flex items-center gap-2">
+        <img src="/images/Vector (1).png" alt="" class="w-5 h-5" />
+        <span class="pl-2 text-lg font-semibold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        </div>
+        
+  <!-- ----------------------card------------------------------------      -->     
+
+     <!-- ----------------------card------------------------------------      -->
+
+        <div class="bg-white p-8">
+          <div class="flex items-center gap-2">
+        <img src="/images/Vector (1).png" alt="" class="w-5 h-5" />
+        <span class="pl-2 text-lg font-semibold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        </div>
+        
+  <!-- ----------------------card------------------------------------      -->     
+        
+        
+    </div>
+
+  
+</section>
+ 
+
+
+<!-- ----------- ------------ -->
+
+<!-- ----------- ------------ -->
+
+
+<section>
+  <div class="md:px-16 px-4 mt-12 py-12 bg-black">
+
+    <!-- --------------- Whats Included Nav -------------- -->
+    <div class="w-full flex flex-col md:flex-row">
+      <div class="flex items-center justify-between w-full">
+        <h3 class="text-3xl font-semibold text-white">Latest Offers</h3>
+        <button class="bg-red-400 text-white p-1 text-xs px-6">button</button>
+      </div>
+    </div>
+    <!-- --------------- Whats Included Nav -------------- -->
+
+    
+      <div class="grid w-full md:grid-cols-3 sm:grid-cols-2 w-full gap-6 mt-12">
+        
+   <!-- ----------------------card------------------------------------      -->
+
+        <div class="p-8 border border-red-400 rounded-lg text-white">
+          <div >
+                <span class=" text-2xl font-bold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        <p class="mt-2 text-[10px] uppercase tracking-wider ">*T&amp;C Apply
+        </p>
+
+        </div>
+        
+  <!-- ----------------------card------------------------------------      -->      
+
+     <!-- ----------------------card------------------------------------      -->
+
+        <div class="p-8 border border-teal-400 rounded-lg text-white">
+          <div >
+                <span class=" text-2xl font-bold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        <p class="mt-2 text-[10px] uppercase tracking-wider ">*T&amp;C Apply
+        </p>
+
+        </div>
+        
+  <!-- ----------------------card------------------------------------      -->     
+
+    
+
+     <!-- ----------------------card------------------------------------      -->
+
+        <div class="p-8 border border-yellow-400 rounded-lg text-white">
+          <div >
+                <span class=" text-2xl font-bold">All-inclusive utility bills</span>
+        </div>
+        <p class="mt-4">Your rent is all-inclusive of utility bills (subject to a fair usage allowance) - so you shouldn’t receive any bills for electricity, gas or water. No need to argue with your flatmates over bills!</p>
+        <p class="mt-2 text-[10px] uppercase tracking-wider ">*T&amp;C Apply
+        </p>
+
+        </div>
+        
+        
+  <!-- ----------------------card------------------------------------      -->     
+        
+        
+    </div>
+
+  
+</section>            
+
+
+<!-- ----------- ------------ -->
+
+<!-- ----------- ------------ -->
+
+
+<!-- ----------------- infinate scroll ---------------- -->
+
+<section>
+  <div class="flex flex-col md:flex-row md:px-16 px-4 " >
+
+    
+
+
+    <div class="relative  flex flex-col justify-center  overflow-hidden">
+        <div class="w-full mx-auto px-4 md:px-6 py-24">
+            <div class="text-center">
+
+                <!-- Logo Carousel animation left -->
+                <div
+                    x-data="{}"
+                    x-init="$nextTick(() => {
+                        let ul = $refs.logos;
+                        ul.insertAdjacentHTML('afterend', ul.outerHTML);
+                        ul.nextSibling.setAttribute('aria-hidden', 'true');
+                    })"
+                    class="w-full inline-flex flex-nowrap overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]"
+                >
+                    <ul x-ref="logos" class="flex items-center justify-center md:justify-start [&_li]:mx-4 [&_img]:max-w-none animate-infinite-scroll-left">
+                <li>
+                  <div class="relative w-96 h-48 bg-teal-400 rounded-lg text-white font-bold text-xl pt-6 px-6">
+    
+                  <div>
+                  “the building has amazing social spaces that I use frequently, there's always fun events going on, the location is really convenient.”
+                  </div>
+
+                  <img
+                  src="images/studentcrowd.png"
+                  alt=""
+                  class="absolute bottom-4 right-4 h-8"
+                  />
+
+                  </div>
+                </li>
+
+                <li>
+                  <div class="relative w-96 h-48 bg-red-400 rounded-lg text-white font-bold text-xl pt-6 px-6">
+    
+                  <div>
+                  “the building has amazing social spaces that I use frequently, there's always fun events going on, the location is really convenient.”
+                  </div>
+
+                  <img
+                  src="images/studentcrowd.png"
+                  alt=""
+                  class="absolute bottom-4 right-4 h-8"
+                  />
+
+                  </div>
+                </li>
+                <li>
+                  <div class="relative w-96 h-48 bg-black rounded-lg text-white font-bold text-xl pt-6 px-6">
+    
+                  <div>
+                  “the building has amazing social spaces that I use frequently, there's always fun events going on, the location is really convenient.”
+                  </div>
+
+                  <img
+                  src="images/studentcrowd.png"
+                  alt=""
+                  class="absolute bottom-4 right-4 h-8"
+                  />
+
+                  </div>
+                </li>
+                <li>
+                  <div class="relative w-96 h-48 bg-yellow-400 rounded-lg text-white font-bold text-xl pt-6 px-6">
+    
+                  <div>
+                  “the building has amazing social spaces that I use frequently, there's always fun events going on, the location is really convenient.”
+                  </div>
+
+                  <img
+                  src="images/studentcrowd.png"
+                  alt=""
+                  class="absolute bottom-4 right-4 h-8"
+                  />
+
+                  </div>
+                </li>
+                        
+                    </ul>                
+                </div>
+                <!-- End: Carousel animation left -->
+
+
+                <!-- Logo Carousel animation right -->
+                <div
+                    x-data="{}"
+                    x-init="$nextTick(() => {
+                        let ul = $refs.logos;
+                        ul.insertAdjacentHTML('afterend', ul.outerHTML);
+                        ul.nextSibling.setAttribute('aria-hidden', 'true');
+                    })"
+                    class="w-full inline-flex flex-nowrap overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]"
+                >
+                    <ul x-ref="logos" class="flex items-center justify-center md:justify-start [&_li]:mx-8 [&_img]:max-w-none animate-infinite-scroll-right mt-6">
+                        <li>
+                  <div class="relative w-96 h-48 bg-teal-400 rounded-lg text-white font-bold text-xl pt-6 px-6">
+    
+                  <div>
+                  “the building has amazing social spaces that I use frequently, there's always fun events going on, the location is really convenient.”
+                  </div>
+
+                  <img
+                  src="images/studentcrowd.png"
+                  alt=""
+                  class="absolute bottom-4 right-4 h-8"
+                  />
+
+                  </div>
+                </li>
+
+                <li>
+                  <div class="relative w-96 h-48 bg-red-400 rounded-lg text-white font-bold text-xl pt-6 px-6">
+    
+                  <div>
+                  “the building has amazing social spaces that I use frequently, there's always fun events going on, the location is really convenient.”
+                  </div>
+
+                  <img
+                  src="images/studentcrowd.png"
+                  alt=""
+                  class="absolute bottom-4 right-4 h-8"
+                  />
+
+                  </div>
+                </li>
+                <li>
+                  <div class="relative w-96 h-48 bg-black rounded-lg text-white font-bold text-xl pt-6 px-6">
+    
+                  <div>
+                  “the building has amazing social spaces that I use frequently, there's always fun events going on, the location is really convenient.”
+                  </div>
+
+                  <img
+                  src="images/studentcrowd.png"
+                  alt=""
+                  class="absolute bottom-4 right-4 h-8"
+                  />
+
+                  </div>
+                </li>
+                <li>
+                  <div class="relative w-96 h-48 bg-yellow-400 rounded-lg text-white font-bold text-xl pt-6 px-6">
+    
+                  <div>
+                  “the building has amazing social spaces that I use frequently, there's always fun events going on, the location is really convenient.”
+                  </div>
+
+                  <img
+                  src="images/studentcrowd.png"
+                  alt=""
+                  class="absolute bottom-4 right-4 h-8"
+                  />
+
+                  </div>
+                </li>
+                    </ul>                
+                </div>
+                <!-- End: Carousel animation right -->
+
+                  
+                
+            </div>
+
+        </div>
+      </div>
+    
+
+    
+   
+
+  </div>
+</section> 
+
+<!-- ----------------- infinate scroll ---------------- -->             
+
+
+<!-- ----------- ------------ -->
+
+<!-- ----------- ------------ -->
+
+
+<section>
+  
+  <div class="md:px-16 px-4 mt-12 " >
+
+        <div class="flex items-center justify-between w-full mb-12 ">
+        <h3 class="text-2xl font-semibold uppercase">Important information</h3>
+      
+    </div>  
+
+    <div class="-mx-4 -my-2 space-y-0 divide-y divide-gray-200">
+          
+
+
+  <details class="group px-4 py-3 [&amp;_summary::-webkit-details-marker]:hidden">
+    <summary class="flex cursor-pointer items-center justify-between gap-4 font-bold text-gray-900 hover:text-gray-700 uppercase group-open:text-red-400 ">
+      <span>Tenancy Agreement</span>
+
+      <svg class="text-gray-700 size-5 shrink-0 transition-transform duration-300 group-open:-rotate-180" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+      </svg>
+    </summary>
+
+    <div class="py-4">
+      <p class="text-gray-700">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deserunt similique, quae hic
+        dicta quo facere facilis praesentium a sunt, est quia pariatur nam, modi aut minus iste
+        odio consectetur molestias iusto cupiditate ullam laborum veniam quos officia. Quos,
+        temporibus perspiciatis!
+      </p>
+    </div>
+  </details>
+
+  <details class="group px-4 py-3 [&amp;_summary::-webkit-details-marker]:hidden">
+    <summary class="flex cursor-pointer items-center justify-between gap-4 font-bold text-gray-900 hover:text-gray-700 uppercase group-open:text-red-400">
+      <span>Payment details</span>
+
+      <svg class="size-5 shrink-0 transition-transform duration-300 group-open:-rotate-180 text-gray-900" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+      </svg>
+    </summary>
+
+    <div class="py-4">
+      <p class="text-gray-700">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deserunt similique, quae hic
+        dicta quo facere facilis praesentium a sunt, est quia pariatur nam, modi aut minus iste
+        odio consectetur molestias iusto cupiditate ullam laborum veniam quos officia. Quos,
+        temporibus perspiciatis!
+      </p>
+    </div>
+  </details>
+
+  <details class="group px-4 py-3 [&amp;_summary::-webkit-details-marker]:hidden">
+    <summary class="flex cursor-pointer items-center justify-between gap-4 font-bold text-gray-900 hover:text-gray-700 uppercase group-open:text-red-400">
+      <span>My Deposit</span>
+
+      <svg class="size-5 shrink-0 transition-transform duration-300 group-open:-rotate-180 text-gray-900" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+      </svg>
+    </summary>
+
+    <div class="py-4">
+      <p class="text-gray-700">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deserunt similique, quae hic
+        dicta quo facere facilis praesentium a sunt, est quia pariatur nam, modi aut minus iste
+        odio consectetur molestias iusto cupiditate ullam laborum veniam quos officia. Quos,
+        temporibus perspiciatis!
+      </p>
+    </div>
+  </details>
+</div>
+  </div> 
+</section>     
+
+<section>
+  <div class="flex flex-col md:flex-row md:px-16 px-4 mt-12" >
+          <div class="flex items-center justify-between w-full  ">
+        <h3 class="text-2xl font-semibold uppercase">Nearby Properties</h3>
+      
+    </div>
+  </div> 
+  
+
+
+
+    
+      <div class="md:px-16 grid w-full md:grid-cols-3 sm:grid-cols-2 w-full gap-6 mt-6">
+          <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+        <!-- -------Image------- -->
+    <div class="relative">
+  <img
+    src="images/Rectangle 75.png"
+    alt=""
+    class="w-full object-cover"
+  />
+
+  <button class="absolute top-4 right-4 bg-teal-100 text-teal-600 font-semibold text-xs px-2 py-1 rounded uppercase rounded-xl">
+    £200 Cashback
+  </button>
+</div>
+<!-- -------Image------- -->
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+<!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+            <!-- -------Image------- -->
+    <div class="relative">
+  <img
+    src="images/Rectangle 78.png"
+    alt=""
+    class="w-full object-cover"
+  />
+
+  <button class="absolute top-4 right-4 bg-teal-100 text-teal-600 font-semibold text-xs px-2 py-1 rounded uppercase rounded-xl">
+    £400 Cashback
+  </button>
+</div>
+<!-- -------Image------- -->
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+          <!-- ----------------------------- Card -->
+  <div class="shadow shadow-gray-100 pb-6 w-full">
+    
+            <!-- -------Image------- -->
+    <div class="relative">
+  <img
+    src="images/Rectangle 80.png"
+    alt=""
+    class="w-full object-cover"
+  />
+
+  <button class="absolute top-4 right-4 bg-teal-100 text-teal-600 font-semibold text-xs px-2 py-1 rounded uppercase rounded-xl">
+    £400 Cashback
+  </button>
+</div>
+<!-- -------Image------- -->
+    <h2 class="p-2 font-bold text-lg uppercase">Standard En Suite | ground floor</h2>
+    <p class="px-2 font-semibold ">From £141pw</p>
+    <div class="mt-4 flex gap-4">
+      
+    </div>
+  </div>
+
+<!-- ------------------------------------- Card  -->
+       </div> 
+</section>
+
+
+
+
+
+
+
+<!-- ----------- ------------ -->
+  <!-- ------------ MENU MOCK UP ------------- -->
+<footer >
+    <div class="w-full h-16 bg-black mt-6"></div>
+    
+  </footer>
+  <!-- ------------ MENU MOCK UP ------------- -->    
+</body>
+
+
+
+</html>
